@@ -1,0 +1,12 @@
+[project]
+name = "bkhk-mcp-client"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "mcp>=1.26.0",
+    "python-dotenv>=1.0.0",
+    "strands-agents-tools>=0.2.22",
+    "strands-agents[mistral]>=1.29.0",
+]
