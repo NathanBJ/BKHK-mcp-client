@@ -17,7 +17,7 @@ def main():
 
     mcp_server_url = os.environ["MCP_SERVER_URL"]
 
-    print("\nConnecting to BkHK MCP Server...")
+    print("\nConnecting to MCP Server...")
 
     def create_streamable_http_transport():
         return streamablehttp_client(mcp_server_url)

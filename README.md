@@ -1,4 +1,4 @@
-# BKHK MCP Client — Podcast AI Assistant
+# Podcast MCP Client — Podcast AI Assistant
 
 A Python MCP client that connects an AI agent to a podcast knowledge base, allowing it to answer parenting questions as if it were the podcaster — grounded exclusively in podcast content.
 
@@ -40,7 +40,7 @@ The agent and the database are fully decoupled via the [MCP protocol](https://mo
 
 - Python 3.12+
 - [uv](https://docs.astral.sh/uv/) (recommended) or pip
-- A running instance of the BKHK MCP server (see Part 1)
+- A running instance of the MCP server (see Part 1)
 - A [Mistral API key](https://console.mistral.ai/)
 
 ---
@@ -51,7 +51,7 @@ The agent and the database are fully decoupled via the [MCP protocol](https://mo
 
 ```bash
 git clone <repo-url>
-cd BKHK-mcp-client
+cd podcast-mcp-client
 ```
 
 ### 2. Install dependencies
@@ -86,7 +86,7 @@ Edit `.env` and fill in your values:
 
 ### 4. Start the MCP server
 
-Make sure the BKHK MCP server is running and reachable at the URL defined in `MCP_SERVER_URL`. Refer to the [BKHK MCP Server repository](#) for setup instructions.
+Make sure the MCP server is running and reachable at the URL defined in `MCP_SERVER_URL`. Refer to the [MCP Server repository](#) for setup instructions.
 
 ---
 
@@ -99,10 +99,10 @@ uv run python src/podcast_mcp_client.py
 The agent will start an interactive session in your terminal:
 
 ```
-Connecting to BkHK MCP Server...
+Connecting to MCP Server...
 Available tools: ['query_podcast_advices']
 
-Hi I am your BKHK Podcast Teacher Agent. Ask me anything about early childhood and parenting!
+Hi I am your Podcast Teacher Agent. Ask me anything about early childhood and parenting!
 (Type 'exit', 'quit' or 'bye' to end the session)
 
  Your request: _
@@ -141,7 +141,7 @@ The system prompt follows a four-part structure that controls every aspect of th
 ## Project Structure
 
 ```
-BKHK-mcp-client/
+podcast-mcp-client/
 ├── src/
 │   └── podcast_mcp_client.py   # Agent + MCP client logic
 ├── main.py                   # Entry point stub
@@ -155,7 +155,7 @@ BKHK-mcp-client/
 
 ## Related Repositories
 
-- **BKHK MCP Server** — the MCP server exposing the `query_podcast_advices` tool and the ChromaDB podcast database (Part 1)
+- **MCP Server** — the MCP server exposing the `query_podcast_advices` tool and the ChromaDB podcast database (Part 1)
 
 ---
 
